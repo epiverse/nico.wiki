@@ -18,10 +18,11 @@ and finding the same rows via export at
 
 ## Metadata
 
+### start with the JSON docs
 The extracted metadata by a schema was already retrieved 
 ```javascript
 docs = await (await fetch('https://raw.githubusercontent.com/epiverse/nico/refs/heads/main/extract.json')).json()
 ```
-### convert into tsv
+### convert docs into tsv
 
 
