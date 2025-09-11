@@ -15,5 +15,11 @@ nico = await import('https://epiverse.github.io/nico/nico.mjs')
 ```
 and finding the same rows via export at
 ```javascript
-nico.rows
+
+## Metadata
+
+The extracted metadata by a schema was already retrieved 
+```javascript
+dt = await (await fetch('https://raw.githubusercontent.com/epiverse/nico/refs/heads/main/extract.json')).json()
 ```
+### convert into tsv
