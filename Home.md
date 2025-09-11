@@ -20,6 +20,8 @@ and finding the same rows via export at
 
 The extracted metadata by a schema was already retrieved 
 ```javascript
-dt = await (await fetch('https://raw.githubusercontent.com/epiverse/nico/refs/heads/main/extract.json')).json()
+docs = await (await fetch('https://raw.githubusercontent.com/epiverse/nico/refs/heads/main/extract.json')).json()
 ```
 ### convert into tsv
+
+
