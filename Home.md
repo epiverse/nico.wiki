@@ -26,4 +26,12 @@ docs = await (await fetch('https://raw.githubusercontent.com/epiverse/nico/refs/
 
 ### convert docs into tsv
 
+We'll borrow nico's 75 docs 
 
+```javascript
+tsv = await cli.docs2meta()
+```
+
+### Projection: 
+
+https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/38c359da408f32dd76cf275d559682d9/raw/473828af4be74a9edee738163acb8e93cc301718/nicoConfig.json
